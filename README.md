@@ -61,19 +61,29 @@ MutualFundAnalytics/
 ├── data/
 │   ├── raw/
 │   └── processed/
-│
+│       └── clean_nav_history.csv
+│       ├── clean_investor_transactions.csv
+│       └── clean_scheme_performance.csv
 ├── notebooks/
-│
+│   └── EDA_Analysis.ipynb
 ├── scripts/
 │   ├── data_ingestion.py
-│   └── live_nav_fetch.py
+│   ├── live_nav_fetch.py
+│   ├── clean_nav_history.py
+│   ├── clean_transactions.py
+│   ├── clean_scheme_performance.py
+│   └── load_to_sqlite.py
 │
 ├── sql/
+│   ├── schema.sql
+│   └── queries.sql
 │
 ├── dashboard/
 │
 ├── reports/
 │
+├── bluestock_mf.db
+├── data_dictionary.md
 ├── requirements.txt
 ├── README.md
 └── .gitignore
@@ -137,6 +147,18 @@ The API response is parsed and stored as CSV files for further analysis.
 - [x] Validated AMFI codes
 - [x] Generated initial data quality summary
 
+## ✅ Day 2 – Data Cleaning & Database
+- [x] Cleaned NAV history dataset
+- [x] Cleaned investor transactions dataset
+- [x] Cleaned scheme performance dataset
+- [x] Validated expense ratios, transaction types, KYC status, and NAV values
+- [x] Designed SQLite Star Schema
+- [x] Created relational database (bluestock_mf.db)
+- [x] Loaded cleaned datasets into SQLite using SQLAlchemy
+- [x] Verified database row counts
+- [x] Wrote 10 analytical SQL queries
+- [x] Created comprehensive data dictionary
+
 ---
 
 ## 📈 Project Workflow
@@ -149,6 +171,24 @@ Data Ingestion
        │
        ▼
 Data Validation
+       │
+       ▼
+Data Cleaning
+       │
+       ▼
+Processed CSV Files
+       │
+       ▼
+SQLite Database
+       │
+       ▼
+Analytical SQL Queries
+       │
+       ▼
+Exploratory Data Analysis
+       │
+       ▼
+Interactive Dashboard
 ```
 
 ---
