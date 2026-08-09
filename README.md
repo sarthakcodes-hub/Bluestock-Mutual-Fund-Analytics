@@ -177,6 +177,22 @@ The API response is parsed and stored as CSV files for further analysis.
 - [x] Exported charts as PNG/HTML files for the final report
 - [x] Completed EDA_Analysis.ipynb for exploratory analysis and visualization
 
+## ✅ Day 4 – Performance Analytics
+- [x] Computed daily NAV returns for all 40 mutual fund schemes
+- [x] Calculated 1-year, 3-year, and 5-year CAGR for fund performance comparison
+- [x] Calculated and ranked Sharpe Ratios using a 6.5% risk-free rate proxy
+- [x] Calculated and analyzed Sortino Ratios using downside return volatility
+- [x] Computed Alpha and Beta using OLS regression against the Nifty 100 benchmark
+- [x] Calculated Maximum Drawdown and identified peak-to-trough decline periods
+- [x] Developed a composite Fund Scorecard using return, risk, alpha, expense ratio, and drawdown rankings
+- [x] Ranked all 40 mutual fund schemes using a 0–100 composite scoring methodology
+- [x] Selected the top 5 funds based on the composite Fund Score
+- [x] Compared top-performing funds against Nifty 50 and Nifty 100 over a 3-year period
+- [x] Calculated annualized Tracking Error against Nifty 50 and Nifty 100
+- [x] Created benchmark comparison visualization for the top 5 funds
+- [x] Exported performance analytics results and benchmark comparison charts
+- [x] Generated fund_scorecard.csv and tracking_error.csv
+- [x] Completed Performance_Analytics.ipynb covering fund performance, risk, and benchmark analysis
 ---
 
 ## 📈 Project Workflow
