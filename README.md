@@ -159,6 +159,24 @@ The API response is parsed and stored as CSV files for further analysis.
 - [x] Wrote 10 analytical SQL queries
 - [x] Created comprehensive data dictionary
 
+## ✅ Day 3 – Exploratory Data Analysis
+- [x] Performed daily NAV trend analysis for all 40 mutual fund schemes
+- [x] Visualized 2023 bull-run and 2024 market-correction periods
+- [x] Analyzed annual AUM growth by fund house from 2022–2025
+- [x] Analyzed monthly SIP inflow trends from 2022–2025
+- [x] Created category-wise monthly inflow heatmap
+- [x] Analyzed investor demographics by age group and gender
+- [x] Analyzed SIP investment amounts across different age groups
+- [x] Analyzed geographic SIP distribution by state
+- [x] Compared SIP investment distribution between T30 and B30 cities
+- [x] Analyzed mutual fund folio growth from 2022–2025
+- [x] Computed daily NAV return correlations for 10 selected schemes
+- [x] Analyzed aggregate sector allocation across mutual fund portfolios
+- [x] Created 15+ EDA visualizations using Plotly, Seaborn, and Matplotlib
+- [x] Documented 10 key business insights from the exploratory analysis
+- [x] Exported charts as PNG/HTML files for the final report
+- [x] Completed EDA_Analysis.ipynb for exploratory analysis and visualization
+
 ---
 
 ## 📈 Project Workflow
